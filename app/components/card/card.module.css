@@ -1,0 +1,92 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  min-height: 430px;
+  border-radius: 20px;
+  background-color: #fafeff;
+}
+
+.cardWrapper {
+  padding: 12px 16px 16px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+}
+
+.cardImage {
+  border-radius: 20px;
+}
+
+.cardTitle {
+  margin: 0;
+  margin-bottom: 3px;
+  font-weight: 600;
+  font-size: 24px;
+  color: var(--black);
+}
+
+.cardDescr {
+  font-weight: 600;
+  font-size: 14px;
+  color: #838383;
+}
+
+.cardControls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.control {
+  display: flex;
+  align-items: center;
+  column-gap: 6px;
+}
+
+.cardTime,
+.cardSquare {
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--black);
+}
+
+.cardButton {
+  padding: 8px 12px;
+  font-weight: 500;
+  font-size: 14px;
+  text-align: center;
+  border-radius: 10px;
+  text-decoration: none;
+  background-color: var(--dark-gold);
+  color: var(--white);
+}
+
+@media(max-width: 576px) {
+  .card {
+    min-height: 394px;
+    border-radius: 18px;
+  }
+
+  .cardWrapper {
+    padding: 11px 16px 14px 14px;  
+  }
+  
+  .cardTitle {
+    font-size: 22px;
+  }
+
+  .cardDescr {
+    font-size: 12px;
+  }
+
+  .cardTime,
+  .cardSquare {
+    font-size: 12px;
+  }
+
+  .cardButton {
+    padding: 7px 11px 6px 12px;
+    font-size: 12px;
+  }
+}

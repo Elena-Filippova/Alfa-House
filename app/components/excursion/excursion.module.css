@@ -1,0 +1,62 @@
+.excursion {
+  margin-bottom: 77px;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0 40px;
+  max-width: 1200px;
+}
+
+.excursionWrapper {
+  text-align: center;
+}
+
+.excursionTitle {
+  margin: 0;
+  margin-bottom: 25px;
+  font-weight: 600;
+  font-size: 45px;
+  line-height: 110%;
+  text-align: center;
+  color: var(--black);
+}
+
+.titleGold {
+  display: inline-block;
+  color: var(--dark-gold);
+}
+
+.excursionDescr {
+  margin-bottom: 47px;
+  font-size: 22px;
+  line-height: 110%;
+  text-align: center;
+  color: var(--black);
+}
+
+.descrGold {
+  display: block;
+  font-weight: 500;
+  color: var(--dark-gold);
+}
+
+.swiper {
+  margin-bottom: 47px;
+}
+
+.sliderImage {
+  border-radius: 15px;
+}
+
+.excursionBtn {
+  padding: 14px 32px;
+  max-width: 323px;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 124%;
+  letter-spacing: -0.03em;
+  border-radius: 10px;
+  background-color: var(--dark-gold);
+  color: var(--white);
+}

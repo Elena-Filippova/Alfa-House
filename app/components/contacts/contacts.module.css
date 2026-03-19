@@ -1,0 +1,145 @@
+.contacts {
+  margin-bottom: 50px;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0 40px;
+  max-width: 1200px;
+}
+
+.contactsWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+
+.contactsTitle {
+  margin: 0;
+  font-weight: 600;
+  font-size: 45px;
+  line-height: 107%;
+  text-align: center;
+  color: #0f0f0f;
+}
+
+.contactsBlock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.infoList {
+  margin-bottom: 56px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 28px;
+}
+
+.infoItem {
+  display: flex;
+  align-items: center;
+  column-gap: 26px;
+}
+
+.itemDescr {
+  display: flex;
+  flex-direction: column;
+  row-gap: 14px;
+}
+
+.itemText {
+  font-size: 18px;
+  line-height: 107%;
+  color: var(--black);
+}
+
+.textBold {
+  font-weight: 600;
+  font-size: 22px;
+}
+
+.infoLogo {
+  display: block;
+  text-align: center;
+}
+
+.contactsFormBlock {
+  padding: 38px 37px 39px 37px;
+  max-width: 665px;
+  border-radius: 30px;
+  background-color: var(--white);
+}
+
+.formTitle {
+  margin: 0;
+  margin-bottom: 21px;
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 107%;
+  color: var(--black);
+}
+
+.formDescr {
+  margin-bottom: 40px;
+  max-width: 435px;
+  font-size: 18px;
+  line-height: 107%;
+  color: var(--black);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  max-width: 591px;
+}
+
+.inputName,
+.inputTel,
+.formTextarea {
+  margin-bottom: 8px;
+  padding: 10px 21px;
+  font-family: var(--second-family);
+  font-size: 14px;
+  line-height: 107%;
+  border-radius: 10px;
+  border: 1px solid #9a9a9a;
+  color: #9b9b9b;  
+}
+
+.formTextarea {
+  margin-bottom: 21px;
+  height: 93px;
+}
+
+.formBtn {
+  margin-bottom: 21px;
+  padding: 13px 22px 13px 23px;
+  font-weight: 500;
+  font-size: 17px;
+  text-align: center;
+  border-radius: 10px;
+  background-color: var(--dark-gold);
+  color: var(--white);
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  column-gap: 7px;
+}
+
+.checkbox {
+  width: 19px;
+  height: 19px;
+  border-radius: 4px;
+  border: 1px solid #474747;
+}
+
+.checkboxText {
+  max-width: 507px;
+  font-size: 12px;
+  line-height: 107%;
+  color: var(--black);
+}
+

@@ -1,0 +1,250 @@
+.hero {
+  margin-bottom: 77px;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0 40px;
+  max-width: 1200px;
+}
+
+.heroWrapperTop {
+  margin-bottom: 18px;
+  padding: 176px 31px 27px 27px;
+  display: flex;
+  align-items: flex-end;
+  gap: 162px;
+  border-radius: 20px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-image: url('../../../public/images/hero-bg.webp');
+}
+
+.heroDescrLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.heroTitle {
+  padding: 28px 35px;
+  max-width: 552px;
+  max-height: 150px;
+  border-radius: 25px;
+  backdrop-filter: blur(5.800000190734863px);
+  background-color: #fffffff2;
+}
+
+.title {
+  margin: 0;
+  max-width: 459px;
+  font-weight: 600;
+  font-size: 38px;
+  line-height: 124%;
+  letter-spacing: -0.03em;
+  color: var(--dark-gold);
+}
+
+.heroSubTitle {
+  padding: 14px 38px 14px 39px;
+  max-width: 391px;
+  border-radius: 25px;
+  backdrop-filter: blur(12.199999809265137px);
+  background-color: #191919bd;
+}
+
+.subTitle {
+  margin: 0;
+  max-width: 289px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 124%;
+  letter-spacing: -0.03em;
+  color: var(--white);
+}
+
+.subTitle span {
+  font-weight: 600;
+  color: var(--dark-gold);
+}
+
+.heroDescrRight {
+  padding: 20px 23px 19px 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+  max-width: 348px;
+  min-height: 155px;
+  border-radius: 25px;
+  background-color: var(--dark-gold);
+}
+
+.heroText {
+  margin: 0;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 124%;
+  letter-spacing: -0.03em;
+  color: var(--white);
+}
+
+.heroBtn {
+  display: flex;
+  justify-content: space-between;
+  padding: 11px 15px;
+  border-radius: 10px;
+  text-decoration: none;
+  background-color: var(--dark-white);
+  color: var(--black);
+}
+
+.btnText {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 124%;
+  letter-spacing: -0.03em;
+}
+
+.heroList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.heroListItem {
+  padding: 22px 23px 25px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+  width: calc((100% - 42px) / 4);
+  min-height: 145px;
+  border-radius: 15px;
+  background-position: top 15px right 18px;
+  background-size: auto;
+  background-repeat: no-repeat;
+  background-color: var(--dark-grey);
+}
+
+.itemTitle {
+  margin: 0;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--dark-white);
+}
+
+.itemDescr {
+  margin: 0;
+  max-width: 229px;
+  font-size: 14px;
+  color: var(--dark-white);
+}
+
+.bg1 {
+  background-image: url('../../../public/images/item1.svg');
+}
+
+.bg2 {
+  background-image: url('../../../public/images/item2.svg');
+}
+
+.bg3 {
+  background-image: url('../../../public/images/item3.svg');
+}
+
+.bg4 {
+  background-image: url('../../../public/images/item4.svg');
+}
+
+@media(width >= 340px) {
+  .hero {
+    margin-bottom: 36px;
+  }
+
+  .container {
+    max-width: 360px;
+    padding: 0 10px;
+  }
+
+  .heroWrapperTop {
+    padding: 29px 59px 15px 10px;
+    flex-direction: column;
+    align-items: center;
+    gap: 33px;
+    border-radius: 20px;
+    background-size: 340px 366px;
+    background-image: url('../../../public/images/hero-bg576px.webp');
+  }
+
+  .heroDescrLeft {
+    gap: 122px;
+  }
+
+  .heroTitle {
+    padding: 21px 18px 20px 19px;
+    min-width: 223px;
+    min-height: 122px;
+    border-radius: 17px;
+  }
+
+  .title {
+    max-width: 186px;
+    font-weight: 700;
+    font-size: 22px;
+  }
+
+  .heroSubTitle {
+    padding: 19px 22px;
+    border-radius: 17px;
+  }
+
+  .subTitle {
+    max-width: 227px;
+    font-size: 16px;
+  }
+
+  .heroDescrRight {
+    gap: 25px;
+    max-width: 340px;
+  }
+
+  .btnText {
+    font-size: 14px;
+  }
+
+  .heroBtn {
+    min-width: 300px;
+  }
+
+  .heroText {
+    font-size: 20px;
+  }
+
+  .heroList {
+    row-gap: 5px;
+    column-gap: 3px;
+  }
+
+  .heroListItem {
+    padding: 14px 11px 16px 10px;
+    gap: 15px;
+    width: calc((100% - 3px) / 2);
+    min-height: 163px;
+    background-position: left 10px top 15px;
+  }
+
+  .itemTitle {
+    align-self: flex-end;
+    max-width: 88px;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 136%;
+  }
+
+  .itemDescr {
+    font-size: 12px;
+  }
+
+  .bg3 {
+    gap: 36px;
+  }
+}
